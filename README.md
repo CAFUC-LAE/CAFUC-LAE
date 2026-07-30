@@ -28,7 +28,7 @@ Our mission is to develop a Sensing–Understanding–Decision collaborative arc
 
 ## 📰 News  
 🎉 July 2026 
-- SkyMind was officially established on July 30, 2026.🚀🚀🚀
+- SkyMind was officially established on July 30, 2026🚀🚀🚀
 ## 👥 Team Members  
 
 ## 📚 Publications  
