@@ -21,7 +21,7 @@ Our mission is to develop a Sensing–Understanding–Decision collaborative arc
 - Recognition of Traffic Accidents Based on VLM
 - Development of LMM for Multi-Source Sensor Fusion
 ### 🚡UAV-based Path Planning  
-- Multi-Robot Path Co-Planning Based on Distributed Robust Optimization
+- UAV Network Path Co-Planning Based on Distributed Robust Optimization
 
 ## 🧩 Open Sources
 
